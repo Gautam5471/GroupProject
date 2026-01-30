@@ -1,0 +1,534 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color:rgb(39,38,38);
+}
+.navbar{
+    color: bisque;
+    margin-left: 20vw;
+}
+.firstimg{
+    height: 25rem;
+    width: 60rem;
+}
+#me{
+padding: 10px;
+border-radius:20px ;
+background-color: black;
+color: white;
+box-shadow: 0px 0px 20px orangered;
+}
+#me:hover{
+    color:rgb(193, 132, 52);
+}
+.navbar2{
+    color: white;
+    display: flex;
+    margin-left: 45vw;
+    font-size: 25px;
+    gap: 20px;
+}
+#we{
+    position:relative;
+
+}
+.second{
+    margin-left: 10vw;
+}
+/* #us{ */
+    /* margin-left: 40vw; */
+/* } */
+.us{
+margin-left: 50vw;
+/* position: relative; */
+/* position: absolute; */
+margin-top: -80px;
+gap: 20px;
+justify-content: center;
+/* justify-items: center; */
+}
+#he{
+    padding: 10px;
+    /* margin-top: -10vh; */
+    border-radius: 10px;
+    margin-left: 40vw;
+    background-color: orangered;
+    font-size: 15px;
+   box-shadow: 0px 0px 15px white;
+    color: white;
+}
+#he:hover{
+    color:burlywood;
+}
+.middle{
+    margin-top: 2rem;
+    margin-left: 15rem;
+
+}
+.end{
+   margin-top: 2rem;
+    margin-left: 15rem;
+}
+#you{
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 15px;
+    background-color: orangered;
+    box-shadow: 0px 0px 20px white;
+}
+#you:hover{
+    color: bisque;
+}
+.end2{
+    position: absolute;
+}
+.anjali{
+    background-color: black;
+    color: white;
+}
+#enjoy{
+    height: 70px;
+    width: 70px;
+    /* gap: 20rem; */
+    /* align-items: center; */
+}
+
+/* 2 */
+
+.A2{
+    width: 100vw;
+    height: 300px;
+    background-color: black;
+    padding-top: 50px;
+
+
+}
+.a2{
+    padding: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+.ax2{
+    height: 50px;
+    width: 80%;
+    margin-left: 70px;
+    box-shadow: 5px 5px 5px 5px rgb(79, 77, 77);
+    border-radius: 3px;
+}
+#img2a{
+    height: 50px;
+    width: 80%;
+    margin-left: 90px;
+
+}
+.b2{
+    height: 500px;
+    width: 100vw;
+    /* background-color: aqua; */
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+}
+.by2{
+    height: 400px;
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    background-color: blue;
+    background-color: rgba(24, 20, 20, 0.253);
+    border-radius: 5px;
+    box-shadow: 5px 5px 5px 5px rgb(79, 77, 77);
+}
+
+
+.pa{
+    display: flex;
+    flex-direction: row;
+     height: 200px;
+     width: 1000px;
+     font-size: larger;
+     
+
+}
+.p1{
+    padding: 40px;
+     color: beige;
+     cursor: pointer;
+    
+
+}
+.p2{
+    height: 50px;
+    width: 900px;
+    padding: 30px;
+    padding-top: 50px;
+    font-size: larger;
+    color: beige;
+
+
+}
+#ss{
+    height: 50px;
+     width: 700px;
+
+}
+
+.qa{
+    height: 200px;
+    width: 1000px;
+   
+
+}
+#img2b{
+     height: 200px;
+     width: 1000px;
+    
+
+    
+
+}
+
+/* 3 */
+
+#Gautam{
+    margin-top: 25rem;
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items:center;
+    background-color: rgba(20, 17, 17, 0.692);
+}
+#login{
+    background-color: coral;
+    height: 2.5rem;
+    width: 5rem;
+    border: none;
+    border-radius: 0.2rem;
+    cursor: pointer;
+}
+header div button{
+    border: none;
+    cursor: pointer;
+}
+#hed{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+}
+#coding{
+    font-size: cover;
+}
+.course{
+margin: 3rem;
+margin-left: 10.5rem;
+}
+
+#coursedetail{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 2rem;
+margin-left: 10.5rem;
+margin-right: 10.5rem;
+gap: 5rem;
+}
+#coursedetail img{
+height: 6rem;
+width:6rem;
+}
+
+.Aboutdata{
+margin: 3rem;
+margin-left: 10.5rem;
+margin-right: 10.5rem;
+display: flex;
+flex-direction: column;
+gap: 1rem;
+}
+
+.coursetype{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    /* width: 400px; */
+    /* margin-left: 10.5rem; */
+    /* margin-right: 10.5rem; */
+    
+}
+
+.coursetype section{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(16, 18, 18, 0.472);
+
+}
+.show{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: coral;
+    height: 40px;
+    width: 350px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.live{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap:3rem; */
+   
+}
+.live button{
+     border-radius: 5px;
+     border: none;
+     height: 35px;
+     width: 100px;
+     margin: 1rem;
+    background-color: coral;
+    color:white;
+    cursor: pointer;
+
+}
+.you{
+    padding: 2rem;
+
+    margin-left: 10rem;
+}
+
+.c{
+    background-color: blueviolet;
+    margin-bottom: 1rem;
+    padding: 5px;
+
+    /* background-image: linear-gradient(to left,to right , blueviolet blue); */
+
+}
+.java{
+    background-color: rgba(67, 67, 233, 0.691);
+    margin-bottom: 1rem;
+    padding: 5px;
+
+
+}
+.python{
+    background-color: rgba(0, 128, 0, 0.459);
+    margin-bottom: 1rem;
+    padding: 5px;
+}
+.box{
+    height: 2px;
+    width: 80vw;
+}
+.includess{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+#ABC{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin: 1rem;
+}
+
+/* 4 */
+
+#Biraj{
+    padding: 5rem;
+}
+#getcaRR{
+    height: 3rem;
+    width: 10rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+head
+{ 
+    background-color: black;
+}
+body{
+    background-color: black;
+    color: white;
+}
+button{
+    background-color: rgb(249, 164, 7);
+    color:white;
+}
+div{
+    background-color:rgb(14, 19, 30);
+}
+
+#ss{
+    height: 20rem;
+    width: 70rem;
+}
+
+#bb{
+    height:5rem;
+    width: 70rem;
+}
+/* 5 */
+
+.L{
+    width: 100vw;
+    height: 700px;
+    background-color: black;
+    /* padding-top: 50px; */
+    display: flex;
+
+    justify-items: center;
+    align-items: center;
+}
+.m{
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    width: 1000px;
+    background-color: aqua;
+    margin-left: 200px;
+      background-color: rgba(24, 20, 20, 0.253);
+    border-radius: 6px;
+    box-shadow: 5px 5px 5px 5px rgb(79, 77, 77);
+    
+}
+.m1{
+      height: 100px;
+      width: 600px;
+      padding: 30px;
+      color: whitesmoke;
+}
+.m2{
+     height: 280px;
+      width: 900px;
+      display: flex;
+}
+.ma{
+     width: 450px;
+     height: 200px;
+     padding: 10px;
+
+}
+#blackt{
+     height: 300px;
+      width: 450px;
+
+}
+.mb{
+     width: 450px;
+     height: 200px;
+     padding: 10px;
+      color: rgb(176, 171, 171);
+   
+
+}
+.m3{
+    height: 100px;
+      width: 600px;
+      padding: 30px;
+      
+}
+#pg5{
+    height: 60px;
+     width: 400px;
+     margin-top: 10px;
+}
+
+
+/* 6 */
+
+#Biraj6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+head
+{ 
+    background-color: black;
+}
+body{
+    background-color: black;
+}
+div{
+    background-color: rgb(15, 13, 22);
+    color: white;
+}
+#ss{
+    height:20rem;
+    width:auto;
+}
+.do{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+
+}
+
+/* 7 */
+
+
+.maindiv {
+    background: #010110;
+    width: 100vw;
+    height: 100vh;
+}
+.div10{
+    color: azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div2{
+    color: azure;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.div3{
+    color: azure;
+}
+.div21{
+    padding: 0%;
+}
+
+.div11{
+    height: 60px;
+    width: 100vw;
+
+}
+.div33{
+    height: 20px;
+    width: 40px;
+}
+.div31{
+    height: 20px;
+    width: 10px;
+}
+.div3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.div32{
+    position: relative
+}
